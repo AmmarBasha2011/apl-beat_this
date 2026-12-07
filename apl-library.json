@@ -1,0 +1,20 @@
+{
+  "name": "beat_this",
+  "package": "beat-this",
+  "version": "1.0.0",
+  "title": "مكتبة beat_this — مكتبة beat_this للغة APL للغة APL",
+  "description": "مكتبة beat_this للغة APL. كلمات عربية للغة APL تلف حزمة beat_this.",
+  "entry": "beat_this_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beat-this"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beat_this"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beat_this"
+}
